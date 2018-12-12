@@ -7,3 +7,14 @@
 * "There’s a component style that I’d like to try out on this app, the basic contact style that UI that we see ubiquitously on e.g. linkedIn, facebook, twitter, etc." - AR
 
 * "We can go beyond into setting up components for the dashboard view " -Mt
+
+class CreateContacts < ActiveRecord::Migration[5.2]
+  def change
+    create_table :contacts do |t|
+      t.string :name
+      t.string :company
+      t.string :info
+       t.timestamps
+    end
+  end
+end
