@@ -1,3 +1,5 @@
+Core short term goals accomplished. Need to rig + test an api fetch in future session to fully integrate api to client. 
+
 ### Short Term Goals:
 1. Setting up the API (schema, migrations, etc)
 2. basic User + "contact" models 
