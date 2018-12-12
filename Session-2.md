@@ -1,5 +1,5 @@
 ### Short Term Goals:
-1. Setting up the API 
+1. Setting up the API (schema, migrations, etc)
 2. basic User + "contact" models 
 3. A welcome view in react->display
 
