@@ -8,6 +8,7 @@
 
 * "We can go beyond into setting up components for the dashboard view " -Mt
 
+~~~
 class CreateContacts < ActiveRecord::Migration[5.2]
   def change
     create_table :contacts do |t|
@@ -18,3 +19,4 @@ class CreateContacts < ActiveRecord::Migration[5.2]
     end
   end
 end
+~~~
